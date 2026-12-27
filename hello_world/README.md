@@ -1,3 +1,8 @@
 # Hello, World
 
 This project introduces the C programming language, compilation, preprocessing, and basic output functions.
+
+## Tasks
+
+- 0-preprocessor: Runs a C file through the preprocessor.
+- 1-compiler: Compiles a C file without linking.
