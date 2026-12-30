@@ -1,28 +1,25 @@
 #include <stdio.h>
 
+/**
+ * main - Finds and prints the largest prime factor
+ * of the number 612852475143
+ *
+ * Return: Always 0
+ */
 int main(void)
 {
-	unsigned long n;
-	unsigned long factor;
-	unsigned long largest;
+	unsigned long int n = 612852475143;
+	unsigned long int factor = 2;
 
-	n = 612852475143UL;
-	factor = 2;
-	largest = 1;
-
-	while (n > 1)
+	while (factor * factor <= n)
 	{
 		if (n % factor == 0)
-		{
-			largest = factor;
 			n /= factor;
-		}
 		else
-		{
 			factor++;
-		}
 	}
 
-	printf("%lu\n", largest);
+	printf("%lu\n", n);
+
 	return (0);
 }
